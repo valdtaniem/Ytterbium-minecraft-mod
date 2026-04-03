@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "#"
+  ],
+  "key": {
+    "#": "ytterbium:ytterbium"
+  },
+  "result": {
+    "id": "ytterbium:ytterbium_powder",
+    "count": 4
+  }
+}
