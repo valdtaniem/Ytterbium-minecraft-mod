@@ -1,10 +1,9 @@
-package dev.yixboost.ytterbium;
+package dev.yixboost.ytterbium.blocks;
 
+import dev.yixboost.ytterbium.Ytterbium;
 import net.minecraft.block.BlockState;
 import net.minecraft.block.entity.BlockEntity;
 import net.minecraft.util.math.BlockPos;
-import net.minecraft.util.math.Direction;
-import net.minecraft.world.BlockView;
 import net.minecraft.world.World;
 
 public class ClockBlockEntity extends BlockEntity {
@@ -25,9 +24,12 @@ public class ClockBlockEntity extends BlockEntity {
 
     public static void tick(World world, BlockPos pos, BlockState state, ClockBlockEntity blockEntity) {
         if (world.isClient()) return;
-        if (world.isPlayerInRange(pos.getX(),pos.getY(),pos.getZ(),3)) {
-            Ytterbium.LOGGER.info("Power is: {}", blockEntity.power);
-        }
+        //if (world.isPlayerInRange(pos.getX(),pos.getY(),pos.getZ(),3)) {
+        //    Ytterbium.LOGGER.info("Power is: {}", blockEntity.power);
+        //}
+
+        // if (world.getTime() % 4 == 0) ---> for every 4th tick?
+
         blockEntity.power = (blockEntity.power + 1) % 16;
         world.updateNeighborsAlways(pos, state.getBlock(), null);
     }

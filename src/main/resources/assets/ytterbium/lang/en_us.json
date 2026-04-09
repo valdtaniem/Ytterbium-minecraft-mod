@@ -4,6 +4,8 @@
   "item.ytterbium.ytterbium_staff": "Ytterbium Staff",
   "itemTooltip.ytterbium.ytterbium_staff": "This staff is EXTREMELY powerful, don't let it fall into the wrong hands.",
   "block.ytterbium.ytterbium_ore": "Ytterbium Ore",
-  "block.ytterbium.ytterbium_clock": "Clock",
+  "block.ytterbium.ytterbium_clock": "Analog Clock",
+  "block.ytterbium.ytterbium_binary_clock": "Binary Clock",
+  "block.ytterbium.segment_display": "Segment Display",
   "effect.ytterbium.radiation": "Radiation"
 }

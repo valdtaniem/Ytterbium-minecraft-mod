@@ -1,5 +1,6 @@
-package dev.yixboost.ytterbium;
+package dev.yixboost.ytterbium.items;
 
+import dev.yixboost.ytterbium.Ytterbium;
 import net.fabricmc.fabric.api.itemgroup.v1.ItemGroupEvents;
 import net.fabricmc.fabric.api.registry.CompostingChanceRegistry;
 import net.fabricmc.fabric.api.registry.FuelRegistryEvents;

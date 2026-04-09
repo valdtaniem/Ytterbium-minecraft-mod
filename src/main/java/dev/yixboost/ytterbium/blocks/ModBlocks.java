@@ -1,5 +1,6 @@
-package dev.yixboost.ytterbium;
+package dev.yixboost.ytterbium.blocks;
 
+import dev.yixboost.ytterbium.Ytterbium;
 import net.fabricmc.fabric.api.itemgroup.v1.ItemGroupEvents;
 import net.minecraft.block.Block;
 import net.minecraft.block.AbstractBlock;
@@ -16,15 +17,15 @@ import net.minecraft.util.Identifier;
 import java.util.function.Function;
 
 public class ModBlocks {
-    private static Block register(String name, Function<AbstractBlock.Settings, Block> blockFactory, AbstractBlock.Settings settings, boolean shouldRegisterItem) {
+    private static Block register(String name, Function<AbstractBlock.Settings, Block> blockFactory, AbstractBlock.Settings settings) {
         RegistryKey<Block> blockKey = keyOfBlock(name);
         Block block = blockFactory.apply(settings.registryKey(blockKey));
 
-        if (shouldRegisterItem) {
-            RegistryKey<Item> itemKey = keyOfItem(name);
-            BlockItem blockItem = new BlockItem(block, new Item.Settings().registryKey(itemKey).useBlockPrefixedTranslationKey());
-            Registry.register(Registries.ITEM, itemKey, blockItem);
-        }
+
+        RegistryKey<Item> itemKey = keyOfItem(name);
+        BlockItem blockItem = new BlockItem(block, new Item.Settings().registryKey(itemKey).useBlockPrefixedTranslationKey());
+        Registry.register(Registries.ITEM, itemKey, blockItem);
+
 
         return Registry.register(Registries.BLOCK, blockKey, block);
     }
@@ -40,16 +41,26 @@ public class ModBlocks {
     public static final Block YTTERBIUM_ORE = register(
             "ytterbium_ore",
             Block::new,
-            AbstractBlock.Settings.create().sounds(BlockSoundGroup.STONE).strength(3.0f),
-            true
+            AbstractBlock.Settings.create().sounds(BlockSoundGroup.STONE).strength(3.0f)
     );
 
 
     public static final Block YTTERBIUM_CLOCK = register(
             "ytterbium_clock",
             YtterbiumClock::new,
-            AbstractBlock.Settings.create().sounds(BlockSoundGroup.COPPER_BULB).strength(1.0f),
-            true
+            AbstractBlock.Settings.create().sounds(BlockSoundGroup.COPPER_BULB).strength(1.0f)
+    );
+
+    public static final Block YTTERBIUM_BINARY_CLOCK = register(
+            "ytterbium_binary_clock",
+            YtterbiumBinaryClock::new,
+            AbstractBlock.Settings.create().sounds(BlockSoundGroup.COPPER_GRATE).strength(1.0f)
+    );
+
+    public static final Block SEGMENT_DISPLAY = register(
+            "segment_display",
+            SegmentDisplay::new,
+            AbstractBlock.Settings.create().sounds(BlockSoundGroup.TRIAL_SPAWNER).strength(1.0f)
     );
 
 
@@ -60,6 +71,14 @@ public class ModBlocks {
 
         ItemGroupEvents.modifyEntriesEvent(ItemGroups.REDSTONE).register((itemGroup) -> {
             itemGroup.add(ModBlocks.YTTERBIUM_CLOCK.asItem());
+        });
+
+        ItemGroupEvents.modifyEntriesEvent(ItemGroups.REDSTONE).register((itemGroup) -> {
+            itemGroup.add(ModBlocks.YTTERBIUM_BINARY_CLOCK.asItem());
+        });
+
+        ItemGroupEvents.modifyEntriesEvent(ItemGroups.REDSTONE).register((itemGroup) -> {
+            itemGroup.add(ModBlocks.SEGMENT_DISPLAY.asItem());
         });
     }
 }

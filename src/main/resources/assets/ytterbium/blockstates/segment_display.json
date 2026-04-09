@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "signal=0":  { "model": "ytterbium:block/segment_display0" },
+    "signal=1":  { "model": "ytterbium:block/segment_display1" },
+    "signal=2":  { "model": "ytterbium:block/segment_display2" },
+    "signal=3":  { "model": "ytterbium:block/segment_display3" },
+    "signal=4":  { "model": "ytterbium:block/segment_display4" },
+    "signal=5":  { "model": "ytterbium:block/segment_display5" },
+    "signal=6":  { "model": "ytterbium:block/segment_display6" },
+    "signal=7":  { "model": "ytterbium:block/segment_display7" },
+    "signal=8":  { "model": "ytterbium:block/segment_display8" },
+    "signal=9":  { "model": "ytterbium:block/segment_display9" },
+    "signal=10": { "model": "ytterbium:block/segment_displaya" },
+    "signal=11": { "model": "ytterbium:block/segment_displayb" },
+    "signal=12": { "model": "ytterbium:block/segment_displayc" },
+    "signal=13": { "model": "ytterbium:block/segment_displayd" },
+    "signal=14": { "model": "ytterbium:block/segment_displaye" },
+    "signal=15": { "model": "ytterbium:block/segment_displayf" }
+  }
+}

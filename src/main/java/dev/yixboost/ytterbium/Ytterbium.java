@@ -1,5 +1,8 @@
 package dev.yixboost.ytterbium;
 
+import dev.yixboost.ytterbium.blocks.ModBlockEntityTypes;
+import dev.yixboost.ytterbium.blocks.ModBlocks;
+import dev.yixboost.ytterbium.items.ModItems;
 import net.fabricmc.api.ModInitializer;
 import net.fabricmc.fabric.api.event.lifecycle.v1.ServerEntityEvents;
 import net.minecraft.entity.ItemEntity;
@@ -23,7 +26,6 @@ public class Ytterbium implements ModInitializer {
             if (entity instanceof ItemEntity itemEntity) {
                 if (itemEntity.getStack().isOf(ModItems.YTTERBIUM_POWDER)) {
                     itemEntity.setOnFireFor(100);
-                    itemEntity.setVelocity(0, 5, 0);
                 }
             }
         });

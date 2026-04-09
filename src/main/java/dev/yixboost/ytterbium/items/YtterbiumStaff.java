@@ -1,5 +1,6 @@
-package dev.yixboost.ytterbium;
+package dev.yixboost.ytterbium.items;
 
+import dev.yixboost.ytterbium.ModEffects;
 import net.minecraft.entity.LivingEntity;
 import net.minecraft.entity.player.PlayerEntity;
 import net.minecraft.item.Item;

@@ -1,4 +1,4 @@
-package dev.yixboost.ytterbium;
+package dev.yixboost.ytterbium.blocks;
 
 import net.fabricmc.fabric.api.object.builder.v1.block.entity.FabricBlockEntityTypeBuilder;
 import net.minecraft.block.entity.BlockEntityType;
@@ -16,7 +16,15 @@ public class ModBlockEntityTypes {
             FabricBlockEntityTypeBuilder.create(ClockBlockEntity::new, ModBlocks.YTTERBIUM_CLOCK).build()
     );
 
+    public static final BlockEntityType<BinaryClockBlockEntity> YTTERBIUM_BINARY_CLOCK = register(
+            "ytterbium_binary_clock",
+            FabricBlockEntityTypeBuilder.create(BinaryClockBlockEntity::new, ModBlocks.YTTERBIUM_BINARY_CLOCK).build()
+    );
 
+    public static final BlockEntityType<SegmentDisplayBlockEntity> SEGMENT_DISPLAY = register(
+            "segment_display",
+            FabricBlockEntityTypeBuilder.create(SegmentDisplayBlockEntity::new, ModBlocks.SEGMENT_DISPLAY).build()
+    );
 
     public static void initialize() {
     }

@@ -1,4 +1,4 @@
-package dev.yixboost.ytterbium;
+package dev.yixboost.ytterbium.blocks;
 
 import com.mojang.serialization.MapCodec;
 import net.minecraft.block.BlockRenderType;
