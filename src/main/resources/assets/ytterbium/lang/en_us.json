@@ -1,0 +1,9 @@
+{
+  "item.ytterbium.ytterbium": "Ytterbium",
+  "item.ytterbium.ytterbium_powder": "Ytterbium Powder",
+  "item.ytterbium.ytterbium_staff": "Ytterbium Staff",
+  "itemTooltip.ytterbium.ytterbium_staff": "This staff is EXTREMELY powerful, don't let it fall into the wrong hands.",
+  "block.ytterbium.ytterbium_ore": "Ytterbium Ore",
+  "block.ytterbium.ytterbium_clock": "Clock",
+  "effect.ytterbium.radiation": "Radiation"
+}

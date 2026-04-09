@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smelting",
+  "ingredient": "ytterbium:ytterbium_ore",
+  "result": {
+    "id": "ytterbium:ytterbium"
+  },
+  "experience": 5.0,
+  "cookingtime": 100
+}
